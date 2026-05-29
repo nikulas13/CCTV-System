@@ -1,0 +1,12 @@
+# Python ignores
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Database ignores
+*.db
+*.sqlite3
+
+# OS files
+.DS_Store
